@@ -1,0 +1,9 @@
+home:
+  login: 'css=a[href="/signin"]'
+
+signin:
+  email: 'css=input[name="email"]'
+  password: 'css=input[name="password"]'
+  submit: 'css=button[type="submit"]'
+  error: 'css=.chakra-alert, [role="alert"], [role="status"], .chakra-form__error-message'
+  logout: 'xpath=//*[self::button or self::a or self::p or self::span][contains(translate(normalize-space(.), "ABCDEFGHIJKLMNOPQRSTUVWXYZ", "abcdefghijklmnopqrstuvwxyz"), "logout") or contains(normalize-space(.), "Đăng xuất")]'

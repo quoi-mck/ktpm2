@@ -1,0 +1,12 @@
+site:
+  url: https://e-commerce-for-testing.onrender.com
+  browser: chrome
+  headless: false
+
+timeouts:
+  page_load: 90
+  element: 20
+
+account:
+  email: admin@example.com
+  password: Admin@12345
